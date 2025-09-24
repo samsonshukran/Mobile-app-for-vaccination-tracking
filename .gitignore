@@ -1,0 +1,5 @@
+# Ignore dataset (if large)
+vaccination_records.csv
+
+# Ignore notebook checkpoints (if you add notebooks later)
+.ipynb_checkpoints/
